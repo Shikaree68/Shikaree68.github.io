@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dmitrii Sychev — C++ developer</title>
+  <meta name="description" content="Portfolio of Dmitrii Sychev: C++17/20, systems software, embedded and computer graphics.">
+  <meta name="author" content="Dmitrii Sychev">
+  <meta name="theme-color" content="#0b0e14">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Dmitrii Sychev">
+  <meta property="og:title" content="Dmitrii Sychev — C++ developer">
+  <meta property="og:description" content="Systems software, embedded and computer graphics in C++17/20.">
+  <meta property="og:url" content="https://shikaree68.github.io/en/">
+  <meta property="og:image" content="https://shikaree68.github.io/assets/og.png">
+  <meta property="og:image:alt" content="Dmitrii Sychev — C++ developer: systems software, embedded and computer graphics">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dmitrii Sychev — C++ developer">
+  <meta name="twitter:description" content="Systems software, embedded and computer graphics in C++17/20.">
+  <meta name="twitter:image" content="https://shikaree68.github.io/assets/og.png">
+
+  <link rel="canonical" href="https://shikaree68.github.io/en/">
+  <link rel="alternate" hreflang="ru" href="https://shikaree68.github.io/">
+  <link rel="alternate" hreflang="en" href="https://shikaree68.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://shikaree68.github.io/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/avatar.png">
+  <link rel="stylesheet" href="../styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dmitrii Sychev",
+    "alternateName": "Дмитрий Сычёв",
+    "url": "https://shikaree68.github.io/en/",
+    "image": "https://shikaree68.github.io/assets/avatar.png",
+    "jobTitle": "C++ developer",
+    "email": "mailto:cpt.rouchxant@gmail.com",
+    "sameAs": [
+      "https://github.com/Shikaree68",
+      "https://t.me/Shikaree68",
+      "https://www.linkedin.com/in/shikaree"
+    ],
+    "knowsAbout": [
+      "C++",
+      "Linux",
+      "POSIX",
+      "Network programming",
+      "Embedded systems",
+      "STM32",
+      "FreeRTOS",
+      "OpenGL",
+      "CMake"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Shikaree68">
+      <img src="../assets/avatar.png" alt="" width="32" height="32">
+      <span>Shikaree68</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#other">More</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="lang-toggle" href="../" hreflang="ru" lang="ru" aria-label="Switch to Russian">RU</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="eyebrow">C++ developer</p>
+        <h1>Dmitrii Sychev</h1>
+        <p class="lead">Systems software, embedded and computer graphics. I write modern C++ (C++17/20) and work with Linux/POSIX, network programming and STM32 microcontrollers.</p>
+        <ul class="stack" aria-label="Stack">
+          <li>C++17/20</li>
+          <li>C11</li>
+          <li>Linux</li>
+          <li>POSIX</li>
+          <li>STM32</li>
+          <li>FreeRTOS</li>
+          <li>Boost.Asio</li>
+          <li>OpenGL 4.6</li>
+          <li>Protobuf</li>
+          <li>CMake</li>
+        </ul>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/Shikaree68" target="_blank" rel="noopener">GitHub</a>
+          <a class="button" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <pre><code><span class="t-key">$</span> whoami
+dmitrii — c++ / systems / embedded
+
+<span class="t-key">$</span> ls projects/
+battle_city        at-modem-simulator
+stm32_barcode      cpp_join_server
+transport-catalogue  spreadsheet
+
+<span class="t-key">$</span> status
+<span class="t-ok">open to work</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2>Selected projects</h2>
+        <p>Six projects that best show the stack: from a game engine to firmware and a network server.</p>
+      </div>
+
+      <article class="project project-wide" style="--accent: #e8590c">
+        <a class="project-media" href="https://github.com/Shikaree68/battle_city" target="_blank" rel="noopener">
+          <img src="../assets/battle-city.gif" alt="Battle City gameplay: a tank moves across the map and shoots a brick wall" loading="lazy" width="768" height="720">
+        </a>
+        <div class="project-body">
+          <div class="project-head">
+            <h3>Battle City</h3>
+            <span class="lang">C++</span>
+          </div>
+          <p>A study clone of the classic Battle City in C++20 and OpenGL 4.6: game loop, sprite renderer, AABB physics and JSON levels. 21 unit tests, Windows and Linux builds in CI, a ready-to-run release.</p>
+          <ul class="tags"><li>C++20</li><li>OpenGL 4.6</li><li>GLFW</li><li>CMake</li></ul>
+          <div class="links">
+            <a href="https://github.com/Shikaree68/battle_city" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/Shikaree68/battle_city/releases/latest" target="_blank" rel="noopener">Release</a>
+            <a href="https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project" style="--accent: #2f9e44">
+          <div class="project-head"><h3>AT-Modem Simulator</h3><span class="lang">C++</span></div>
+          <p>An AT modem emulator for Linux: TTY/termios, a custom backtracking regex engine and unit tests registered with CTest.</p>
+          <ul class="tags"><li>C++20</li><li>Linux</li><li>POSIX</li></ul>
+          <div class="links">
+            <a href="https://github.com/Shikaree68/at-modem-simulator" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
+          </div>
+        </article>
+
+        <article class="project" style="--accent: #d6336c">
+          <div class="project-head"><h3>STM32 Barcode Reader</h3><span class="lang">C</span></div>
+          <p>Firmware for STM32F429: a barcode scanner as a USB input device, FreeRTOS tasks and output to the on-board display.</p>
+          <ul class="tags"><li>C</li><li>STM32F429</li><li>FreeRTOS</li><li>USB Host</li></ul>
+          <div class="links">
+            <a href="https://github.com/Shikaree68/stm32_barcode_reader_plugin" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/Shikaree68/stm32_barcode_reader_plugin/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
+          </div>
+        </article>
+
+        <article class="project" style="--accent: #1c7ed6">
+          <div class="project-head"><h3>cpp_join_server</h3><span class="lang">C++</span></div>
+          <p>Asynchronous TCP server on Boost.Asio: named tables, intersection and symmetric difference; an end-to-end integration test in CI.</p>
+          <ul class="tags"><li>C++20</li><li>Boost.Asio</li><li>TCP</li></ul>
+          <div class="links">
+            <a href="https://github.com/Shikaree68/cpp_join_server" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
+          </div>
+        </article>
+
+        <article class="project" style="--accent: #0c8599">
+          <div class="project-head"><h3>Transport Catalogue</h3><span class="lang">C++</span></div>
+          <p>A transport database router: JSON, Protobuf serialization, SVG map rendering and shortest-path search. Every course example is checked in CI.</p>
+          <ul class="tags"><li>C++17</li><li>Protobuf</li><li>SVG</li><li>JSON</li></ul>
+          <div class="links">
+            <a href="https://github.com/Shikaree68/cpp-transport-catalogue" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/Shikaree68/cpp-transport-catalogue/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
+          </div>
+        </article>
+
+        <article class="project" style="--accent: #7048e8">
+          <div class="project-head"><h3>Spreadsheet</h3><span class="lang">C++</span></div>
+          <p>A GUI-less spreadsheet: an ANTLR4 formula grammar, AST and cell evaluation with dependencies; the core test suite runs through CTest.</p>
+          <ul class="tags"><li>C++17</li><li>ANTLR4</li><li>AST</li><li>CMake</li></ul>
+          <div class="links">
+            <a href="https://github.com/Shikaree68/cpp-spreadsheet" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="other">
+      <div class="section-head">
+        <h2>More projects</h2>
+        <p>Study and test assignments: data structures, networking, embedded and games.</p>
+      </div>
+
+      <ul class="other-grid">
+        <li>
+          <a href="https://github.com/Shikaree68/stm32_simple_task_pwm" target="_blank" rel="noopener">
+            <span class="other-name">stm32_simple_task_pwm</span>
+            <span class="other-desc">STM32F103: USB CDC and PWM control over AT commands.</span>
+            <span class="other-lang">C</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/cpp-search-server" target="_blank" rel="noopener">
+            <span class="other-name">cpp-search-server</span>
+            <span class="other-desc">Search server: document indexing and ranking.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/cpp-simple-vector" target="_blank" rel="noopener">
+            <span class="other-name">cpp-simple-vector</span>
+            <span class="other-desc">A from-scratch vector container.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/cpp-advanced-vector" target="_blank" rel="noopener">
+            <span class="other-name">cpp-advanced-vector</span>
+            <span class="other-desc">Vector with manual memory management and the strong exception guarantee.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/Optional" target="_blank" rel="noopener">
+            <span class="other-name">Optional</span>
+            <span class="other-desc">A from-scratch std::optional.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/cpp-single-linked-list" target="_blank" rel="noopener">
+            <span class="other-name">cpp-single-linked-list</span>
+            <span class="other-desc">A from-scratch singly linked list.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/client_server" target="_blank" rel="noopener">
+            <span class="other-name">client_server</span>
+            <span class="other-desc">Client-server over Unix sockets.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/client_server_Windows" target="_blank" rel="noopener">
+            <span class="other-name">client_server_Windows</span>
+            <span class="other-desc">Client-server over Windows sockets.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/DepthOfMarket" target="_blank" rel="noopener">
+            <span class="other-name">DepthOfMarket</span>
+            <span class="other-desc">An order book.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/CurvesTestTask" target="_blank" rel="noopener">
+            <span class="other-name">CurvesTestTask</span>
+            <span class="other-desc">Curves, a DLL and parallel computation.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Shikaree68/fly_bird" target="_blank" rel="noopener">
+            <span class="other-name">fly_bird</span>
+            <span class="other-desc">A study 2D game in the Flappy Bird style.</span>
+            <span class="other-lang">C++</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>I write modern C++ (C++17/20) and work with Linux/POSIX, network programming and STM32 microcontrollers. I enjoy problems that require understanding how things work under the hood: from TTY and system calls to OpenGL and custom algorithms.</p>
+          <p>In my spare time I bring projects to a state I am not ashamed to show: CI, tests, documentation and ready-to-run builds.</p>
+        </div>
+        <div class="now">
+          <h3>Currently</h3>
+          <ul>
+            <li>Developing Battle City: game logic, tests and cross-platform builds.</li>
+            <li>Going deeper into embedded: STM32, FreeRTOS, USB Host and C firmware.</li>
+            <li>Open to a C++ developer role: systems software, embedded or computer graphics.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Open to interesting C++ work. Reach out on Telegram, LinkedIn or by email.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://t.me/Shikaree68" target="_blank" rel="noopener">
+          <span class="contact-label">Telegram</span>
+          <span class="contact-value">@Shikaree68</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/shikaree" target="_blank" rel="noopener">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">in/shikaree</span>
+        </a>
+        <a class="contact-card" href="mailto:cpt.rouchxant@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">cpt.rouchxant@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://github.com/Shikaree68" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">Shikaree68</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Dmitrii Sychev</p>
+    <p>Built with plain HTML, CSS and JavaScript. Hosted on GitHub Pages.</p>
+  </footer>
+
+  <script src="../app.js"></script>
+</body>
+</html>

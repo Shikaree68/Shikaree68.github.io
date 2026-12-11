@@ -1,4 +1,4 @@
-<p align="center"><sub><b>Русский</b></sub></p>
+<p align="center"><sub><b>Русский</b> · <a href="#english">English</a></sub></p>
 
 # shikaree68.github.io
 
@@ -9,9 +9,10 @@
 
 ## Что внутри
 
-- Один HTML-файл без сборки и зависимостей: `index.html`, `styles.css`, `app.js`.
-- Переключатель RU/EN: тексты хранятся в атрибутах `data-ru` / `data-en`,
-  выбор запоминается в `localStorage`.
+- Две статические страницы без сборки и зависимостей: русская `index.html`
+  и английская `en/index.html`; общие `styles.css` и `app.js`.
+- Переключатель языка — обычная ссылка между `/` и `/en/`, без JavaScript
+  и `localStorage`. У страниц есть `hreflang` и `x-default`.
 - Карточки шести избранных проектов со ссылками на код, CI и релизы.
 - Список остальных учебных проектов, разделы «О себе» и «Контакты».
 - Адаптивная вёрстка, тёмная тема, `prefers-reduced-motion`, skip-link.
@@ -30,12 +31,25 @@ python -m http.server 8000
 ## Структура
 
 ```
-index.html        страница портфолио
+index.html        русская страница портфолио
+en/index.html     английская страница портфолио
 404.html          страница ошибки
 styles.css        оформление
-app.js            переключение языка и год в подвале
+app.js            год в подвале
 favicon.svg       иконка сайта
 assets/           аватар, OG-картинка, GIF Battle City
 robots.txt        правила для поисковых роботов
-sitemap.xml       карта сайта
+sitemap.xml       карта сайта с hreflang
+```
+
+## English
+
+Static portfolio of **Dmitrii Sychev**, a C++ developer working on systems
+software, embedded and computer graphics. The Russian page is served at `/`
+and the English one at `/en/`; the language switch is a plain link.
+
+```bash
+python -m http.server 8000
+# http://127.0.0.1:8000/      (ru)
+# http://127.0.0.1:8000/en/   (en)
 ```

@@ -25,6 +25,9 @@
   <meta name="twitter:image" content="https://shikaree68.github.io/assets/og.png">
 
   <link rel="canonical" href="https://shikaree68.github.io/">
+  <link rel="alternate" hreflang="ru" href="https://shikaree68.github.io/">
+  <link rel="alternate" hreflang="en" href="https://shikaree68.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://shikaree68.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/avatar.png">
   <link rel="stylesheet" href="styles.css">
@@ -59,30 +62,28 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main" data-ru="Перейти к содержимому" data-en="Skip to content">Перейти к содержимому</a>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Shikaree68">
       <img src="assets/avatar.png" alt="" width="32" height="32">
       <span>Shikaree68</span>
     </a>
-    <nav class="nav" aria-label="Основная навигация" data-ru-aria="Основная навигация" data-en-aria="Main navigation">
-      <a href="#projects" data-ru="Проекты" data-en="Projects">Проекты</a>
-      <a href="#other" data-ru="Другие" data-en="More" data-ru-aria="Другие проекты" data-en-aria="More projects">Другие</a>
-      <a href="#about" data-ru="О себе" data-en="About">О себе</a>
-      <a href="#contact" data-ru="Контакты" data-en="Contact">Контакты</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#projects">Проекты</a>
+      <a href="#other">Другие</a>
+      <a href="#about">О себе</a>
+      <a href="#contact">Контакты</a>
     </nav>
-    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
+    <a class="lang-toggle" href="en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
       <div class="hero-text">
-        <p class="eyebrow" data-ru="C++-разработчик" data-en="C++ developer">C++-разработчик</p>
-        <h1 data-ru="Дмитрий Сычёв" data-en="Dmitrii Sychev">Дмитрий Сычёв</h1>
-        <p class="lead"
-           data-ru="Системное программное обеспечение, embedded и компьютерная графика. Пишу на современном C++ (C++17/20), работаю с Linux/POSIX, сетевым программированием и микроконтроллерами STM32."
-           data-en="Systems software, embedded and computer graphics. I write modern C++ (C++17/20) and work with Linux/POSIX, network programming and STM32 microcontrollers.">
+        <p class="eyebrow">C++-разработчик</p>
+        <h1>Дмитрий Сычёв</h1>
+        <p class="lead">
           Системное программное обеспечение, embedded и компьютерная графика. Пишу на современном C++ (C++17/20), работаю с Linux/POSIX, сетевым программированием и микроконтроллерами STM32.
         </p>
         <ul class="stack" aria-label="Стек">
@@ -99,7 +100,7 @@
         </ul>
         <div class="actions">
           <a class="button primary" href="https://github.com/Shikaree68" target="_blank" rel="noopener">GitHub</a>
-          <a class="button" href="#contact" data-ru="Связаться" data-en="Get in touch">Связаться</a>
+          <a class="button" href="#contact">Связаться</a>
         </div>
       </div>
       <div class="hero-card" aria-hidden="true">
@@ -121,9 +122,8 @@ transport-catalogue  spreadsheet
 
     <section class="section" id="projects">
       <div class="section-head">
-        <h2 data-ru="Избранные проекты" data-en="Selected projects">Избранные проекты</h2>
-        <p data-ru="Шесть проектов, которые лучше всего показывают стек: от игрового движка до прошивки и сетевого сервера."
-           data-en="Six projects that best show the stack: from a game engine to firmware and a network server.">
+        <h2>Избранные проекты</h2>
+        <p>
           Шесть проектов, которые лучше всего показывают стек: от игрового движка до прошивки и сетевого сервера.
         </p>
       </div>
@@ -137,13 +137,12 @@ transport-catalogue  spreadsheet
             <h3>Battle City</h3>
             <span class="lang">C++</span>
           </div>
-          <p data-ru="Учебный клон классической Battle City на C++20 и OpenGL 4.6: игровой цикл, спрайтовый рендерер, AABB-физика и уровни из JSON. 21 юнит-тест, сборки на Windows и Linux в CI, готовый релиз."
-             data-en="A study clone of the classic Battle City in C++20 and OpenGL 4.6: game loop, sprite renderer, AABB physics and JSON levels. 21 unit tests, Windows and Linux builds in CI, a ready-to-run release.">
+          <p>
             Учебный клон классической Battle City на C++20 и OpenGL 4.6: игровой цикл, спрайтовый рендерер, AABB-физика и уровни из JSON. 21 юнит-тест, сборки на Windows и Linux в CI, готовый релиз.
           </p>
           <ul class="tags"><li>C++20</li><li>OpenGL 4.6</li><li>GLFW</li><li>CMake</li></ul>
           <div class="links">
-            <a href="https://github.com/Shikaree68/battle_city" target="_blank" rel="noopener" data-ru="Код" data-en="Code">Код</a>
+            <a href="https://github.com/Shikaree68/battle_city" target="_blank" rel="noopener">Код</a>
             <a href="https://github.com/Shikaree68/battle_city/releases/latest" target="_blank" rel="noopener">Release</a>
             <a href="https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
           </div>
@@ -153,65 +152,60 @@ transport-catalogue  spreadsheet
       <div class="project-grid">
         <article class="project" style="--accent: #2f9e44">
           <div class="project-head"><h3>AT-Modem Simulator</h3><span class="lang">C++</span></div>
-          <p data-ru="Эмулятор AT-модема для Linux: TTY/termios, собственный regex-движок с backtracking и юнит-тесты, зарегистрированные в CTest."
-             data-en="An AT modem emulator for Linux: TTY/termios, a custom backtracking regex engine and unit tests registered with CTest.">
+          <p>
             Эмулятор AT-модема для Linux: TTY/termios, собственный regex-движок с backtracking и юнит-тесты, зарегистрированные в CTest.
           </p>
           <ul class="tags"><li>C++20</li><li>Linux</li><li>POSIX</li></ul>
           <div class="links">
-            <a href="https://github.com/Shikaree68/at-modem-simulator" target="_blank" rel="noopener" data-ru="Код" data-en="Code">Код</a>
+            <a href="https://github.com/Shikaree68/at-modem-simulator" target="_blank" rel="noopener">Код</a>
             <a href="https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
           </div>
         </article>
 
         <article class="project" style="--accent: #d6336c">
           <div class="project-head"><h3>STM32 Barcode Reader</h3><span class="lang">C</span></div>
-          <p data-ru="Прошивка для STM32F429: USB-сканер штрихкодов как USB-устройство ввода, задачи FreeRTOS и вывод кода на встроенный дисплей."
-             data-en="Firmware for STM32F429: a barcode scanner as a USB input device, FreeRTOS tasks and output to the on-board display.">
+          <p>
             Прошивка для STM32F429: USB-сканер штрихкодов как USB-устройство ввода, задачи FreeRTOS и вывод кода на встроенный дисплей.
           </p>
           <ul class="tags"><li>C</li><li>STM32F429</li><li>FreeRTOS</li><li>USB Host</li></ul>
           <div class="links">
-            <a href="https://github.com/Shikaree68/stm32_barcode_reader_plugin" target="_blank" rel="noopener" data-ru="Код" data-en="Code">Код</a>
+            <a href="https://github.com/Shikaree68/stm32_barcode_reader_plugin" target="_blank" rel="noopener">Код</a>
             <a href="https://github.com/Shikaree68/stm32_barcode_reader_plugin/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
           </div>
         </article>
 
         <article class="project" style="--accent: #1c7ed6">
           <div class="project-head"><h3>cpp_join_server</h3><span class="lang">C++</span></div>
-          <p data-ru="Асинхронный TCP-сервер на Boost.Asio: именованные таблицы, пересечение и симметрическая разность множеств; сквозной интеграционный тест в CI."
-             data-en="Asynchronous TCP server on Boost.Asio: named tables, intersection and symmetric difference; an end-to-end integration test in CI.">
+          <p>
             Асинхронный TCP-сервер на Boost.Asio: именованные таблицы, пересечение и симметрическая разность множеств; сквозной интеграционный тест в CI.
           </p>
           <ul class="tags"><li>C++20</li><li>Boost.Asio</li><li>TCP</li></ul>
           <div class="links">
-            <a href="https://github.com/Shikaree68/cpp_join_server" target="_blank" rel="noopener" data-ru="Код" data-en="Code">Код</a>
+            <a href="https://github.com/Shikaree68/cpp_join_server" target="_blank" rel="noopener">Код</a>
             <a href="https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
           </div>
         </article>
 
         <article class="project" style="--accent: #0c8599">
           <div class="project-head"><h3>Transport Catalogue</h3><span class="lang">C++</span></div>
-          <p data-ru="Маршрутизатор по транспортной базе: JSON, Protobuf-сериализация, SVG-карта и поиск кратчайшего маршрута. Все примеры курса проверяются в CI."
-             data-en="A transport database router: JSON, Protobuf serialization, SVG map rendering and shortest-path search. Every course example is checked in CI.">
+          <p>
             Маршрутизатор по транспортной базе: JSON, Protobuf-сериализация, SVG-карта и поиск кратчайшего маршрута. Все примеры курса проверяются в CI.
           </p>
           <ul class="tags"><li>C++17</li><li>Protobuf</li><li>SVG</li><li>JSON</li></ul>
           <div class="links">
-            <a href="https://github.com/Shikaree68/cpp-transport-catalogue" target="_blank" rel="noopener" data-ru="Код" data-en="Code">Код</a>
+            <a href="https://github.com/Shikaree68/cpp-transport-catalogue" target="_blank" rel="noopener">Код</a>
             <a href="https://github.com/Shikaree68/cpp-transport-catalogue/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
           </div>
         </article>
 
         <article class="project" style="--accent: #7048e8">
           <div class="project-head"><h3>Spreadsheet</h3><span class="lang">C++</span></div>
-          <p data-ru="Табличный процессор без GUI: грамматика формул на ANTLR4, AST и вычисление ячеек с зависимостями; тесты ядра запускаются через CTest."
-             data-en="A GUI-less spreadsheet: an ANTLR4 formula grammar, AST and cell evaluation with dependencies; the core test suite runs through CTest.">
+          <p>
             Табличный процессор без GUI: грамматика формул на ANTLR4, AST и вычисление ячеек с зависимостями; тесты ядра запускаются через CTest.
           </p>
           <ul class="tags"><li>C++17</li><li>ANTLR4</li><li>AST</li><li>CMake</li></ul>
           <div class="links">
-            <a href="https://github.com/Shikaree68/cpp-spreadsheet" target="_blank" rel="noopener" data-ru="Код" data-en="Code">Код</a>
+            <a href="https://github.com/Shikaree68/cpp-spreadsheet" target="_blank" rel="noopener">Код</a>
             <a href="https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml" target="_blank" rel="noopener">CI</a>
           </div>
         </article>
@@ -220,9 +214,8 @@ transport-catalogue  spreadsheet
 
     <section class="section" id="other">
       <div class="section-head">
-        <h2 data-ru="Другие проекты" data-en="More projects">Другие проекты</h2>
-        <p data-ru="Учебные и тестовые задания: структуры данных, сети, embedded и игры."
-           data-en="Study and test assignments: data structures, networking, embedded and games.">
+        <h2>Другие проекты</h2>
+        <p>
           Учебные и тестовые задания: структуры данных, сети, embedded и игры.
         </p>
       </div>
@@ -231,77 +224,77 @@ transport-catalogue  spreadsheet
         <li>
           <a href="https://github.com/Shikaree68/stm32_simple_task_pwm" target="_blank" rel="noopener">
             <span class="other-name">stm32_simple_task_pwm</span>
-            <span class="other-desc" data-ru="STM32F103: USB CDC и управление PWM по AT-команде." data-en="STM32F103: USB CDC and PWM control over AT commands.">STM32F103: USB CDC и управление PWM по AT-команде.</span>
+            <span class="other-desc">STM32F103: USB CDC и управление PWM по AT-команде.</span>
             <span class="other-lang">C</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/cpp-search-server" target="_blank" rel="noopener">
             <span class="other-name">cpp-search-server</span>
-            <span class="other-desc" data-ru="Поисковый сервер: индексация и ранжирование документов." data-en="Search server: document indexing and ranking.">Поисковый сервер: индексация и ранжирование документов.</span>
+            <span class="other-desc">Поисковый сервер: индексация и ранжирование документов.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/cpp-simple-vector" target="_blank" rel="noopener">
             <span class="other-name">cpp-simple-vector</span>
-            <span class="other-desc" data-ru="Собственная реализация контейнера vector." data-en="A from-scratch vector container.">Собственная реализация контейнера vector.</span>
+            <span class="other-desc">Собственная реализация контейнера vector.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/cpp-advanced-vector" target="_blank" rel="noopener">
             <span class="other-name">cpp-advanced-vector</span>
-            <span class="other-desc" data-ru="Vector с управлением памятью и строгой гарантией исключений." data-en="Vector with manual memory management and the strong exception guarantee.">Vector с управлением памятью и строгой гарантией исключений.</span>
+            <span class="other-desc">Vector с управлением памятью и строгой гарантией исключений.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/Optional" target="_blank" rel="noopener">
             <span class="other-name">Optional</span>
-            <span class="other-desc" data-ru="Собственная реализация std::optional." data-en="A from-scratch std::optional.">Собственная реализация std::optional.</span>
+            <span class="other-desc">Собственная реализация std::optional.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/cpp-single-linked-list" target="_blank" rel="noopener">
             <span class="other-name">cpp-single-linked-list</span>
-            <span class="other-desc" data-ru="Собственная реализация односвязного списка." data-en="A from-scratch singly linked list.">Собственная реализация односвязного списка.</span>
+            <span class="other-desc">Собственная реализация односвязного списка.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/client_server" target="_blank" rel="noopener">
             <span class="other-name">client_server</span>
-            <span class="other-desc" data-ru="Клиент-сервер на Unix-сокетах." data-en="Client-server over Unix sockets.">Клиент-сервер на Unix-сокетах.</span>
+            <span class="other-desc">Клиент-сервер на Unix-сокетах.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/client_server_Windows" target="_blank" rel="noopener">
             <span class="other-name">client_server_Windows</span>
-            <span class="other-desc" data-ru="Клиент-сервер на Windows-сокетах." data-en="Client-server over Windows sockets.">Клиент-сервер на Windows-сокетах.</span>
+            <span class="other-desc">Клиент-сервер на Windows-сокетах.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/DepthOfMarket" target="_blank" rel="noopener">
             <span class="other-name">DepthOfMarket</span>
-            <span class="other-desc" data-ru="Стакан заявок (order book)." data-en="An order book.">Стакан заявок (order book).</span>
+            <span class="other-desc">Стакан заявок (order book).</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/CurvesTestTask" target="_blank" rel="noopener">
             <span class="other-name">CurvesTestTask</span>
-            <span class="other-desc" data-ru="Кривые, DLL и параллельные вычисления." data-en="Curves, a DLL and parallel computation.">Кривые, DLL и параллельные вычисления.</span>
+            <span class="other-desc">Кривые, DLL и параллельные вычисления.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
         <li>
           <a href="https://github.com/Shikaree68/fly_bird" target="_blank" rel="noopener">
             <span class="other-name">fly_bird</span>
-            <span class="other-desc" data-ru="Учебная 2D-игра в стиле Flappy Bird." data-en="A study 2D game in the Flappy Bird style.">Учебная 2D-игра в стиле Flappy Bird.</span>
+            <span class="other-desc">Учебная 2D-игра в стиле Flappy Bird.</span>
             <span class="other-lang">C++</span>
           </a>
         </li>
@@ -310,25 +303,23 @@ transport-catalogue  spreadsheet
 
     <section class="section about" id="about">
       <div class="section-head">
-        <h2 data-ru="О себе" data-en="About">О себе</h2>
+        <h2>О себе</h2>
       </div>
       <div class="about-grid">
         <div>
-          <p data-ru="Пишу на современном C++ (C++17/20). Разбираюсь в Linux/POSIX, сетевом программировании и микроконтроллерах STM32. Люблю задачи, где нужно понять, как всё устроено под капотом: от TTY и системных вызовов до OpenGL и собственных алгоритмов."
-             data-en="I write modern C++ (C++17/20) and work with Linux/POSIX, network programming and STM32 microcontrollers. I enjoy problems that require understanding how things work under the hood: from TTY and system calls to OpenGL and custom algorithms.">
+          <p>
             Пишу на современном C++ (C++17/20). Разбираюсь в Linux/POSIX, сетевом программировании и микроконтроллерах STM32. Люблю задачи, где нужно понять, как всё устроено под капотом: от TTY и системных вызовов до OpenGL и собственных алгоритмов.
           </p>
-          <p data-ru="Проекты в свободное время довожу до состояния, которое не стыдно показать: CI, тесты, документация и готовые сборки."
-             data-en="In my spare time I bring projects to a state I am not ashamed to show: CI, tests, documentation and ready-to-run builds.">
+          <p>
             Проекты в свободное время довожу до состояния, которое не стыдно показать: CI, тесты, документация и готовые сборки.
           </p>
         </div>
         <div class="now">
-          <h3 data-ru="Сейчас" data-en="Currently">Сейчас</h3>
+          <h3>Сейчас</h3>
           <ul>
-            <li data-ru="Развиваю Battle City: игровая логика, тесты и кроссплатформенные сборки." data-en="Developing Battle City: game logic, tests and cross-platform builds.">Развиваю Battle City: игровая логика, тесты и кроссплатформенные сборки.</li>
-            <li data-ru="Углубляюсь в embedded: STM32, FreeRTOS, USB Host и прошивки на C." data-en="Going deeper into embedded: STM32, FreeRTOS, USB Host and C firmware.">Углубляюсь в embedded: STM32, FreeRTOS, USB Host и прошивки на C.</li>
-            <li data-ru="Открыт к позиции C++-разработчика: системное ПО, embedded или компьютерная графика." data-en="Open to a C++ developer role: systems software, embedded or computer graphics.">Открыт к позиции C++-разработчика: системное ПО, embedded или компьютерная графика.</li>
+            <li>Развиваю Battle City: игровая логика, тесты и кроссплатформенные сборки.</li>
+            <li>Углубляюсь в embedded: STM32, FreeRTOS, USB Host и прошивки на C.</li>
+            <li>Открыт к позиции C++-разработчика: системное ПО, embedded или компьютерная графика.</li>
           </ul>
         </div>
       </div>
@@ -336,9 +327,8 @@ transport-catalogue  spreadsheet
 
     <section class="section contact" id="contact">
       <div class="section-head">
-        <h2 data-ru="Контакты" data-en="Contact">Контакты</h2>
-        <p data-ru="Открыт к интересным задачам на C++. Напишите в Telegram, LinkedIn или на почту."
-           data-en="Open to interesting C++ work. Reach out on Telegram, LinkedIn or by email.">
+        <h2>Контакты</h2>
+        <p>
           Открыт к интересным задачам на C++. Напишите в Telegram, LinkedIn или на почту.
         </p>
       </div>
@@ -352,7 +342,7 @@ transport-catalogue  spreadsheet
           <span class="contact-value">in/shikaree</span>
         </a>
         <a class="contact-card" href="mailto:cpt.rouchxant@gmail.com">
-          <span class="contact-label" data-ru="Почта" data-en="Email">Почта</span>
+          <span class="contact-label">Почта</span>
           <span class="contact-value">cpt.rouchxant@gmail.com</span>
         </a>
         <a class="contact-card" href="https://github.com/Shikaree68" target="_blank" rel="noopener">
@@ -365,8 +355,7 @@ transport-catalogue  spreadsheet
 
   <footer class="site-footer">
     <p>© <span id="year">2026</span> Dmitrii Sychev</p>
-    <p data-ru="Сделано на чистом HTML, CSS и JavaScript. Хостинг — GitHub Pages."
-       data-en="Built with plain HTML, CSS and JavaScript. Hosted on GitHub Pages.">
+    <p>
       Сделано на чистом HTML, CSS и JavaScript. Хостинг — GitHub Pages.
     </p>
   </footer>

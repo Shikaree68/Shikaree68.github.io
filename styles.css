@@ -125,6 +125,7 @@ a:hover {
 }
 
 .lang-toggle {
+  display: inline-block;
   min-width: 48px;
   padding: 8px 12px;
   background: var(--surface);
@@ -135,12 +136,15 @@ a:hover {
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.04em;
+  text-align: center;
+  text-decoration: none;
   cursor: pointer;
 }
 
 .lang-toggle:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
+  text-decoration: none;
 }
 
 main {
